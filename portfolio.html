@@ -89,7 +89,7 @@
 
         <div class="card overflow-hidden rounded-3xl border-l-8 border-l-digilayn-primary">
             <div class="p-8 md:p-12 grid lg:grid-cols-[1fr_340px] gap-12 items-center">
-                <div>
+                <div class="order-2 lg:order-1">
                     <div class="flex flex-wrap items-center gap-3 mb-4">
                         <span class="text-xs font-black uppercase bg-digilayn-primary text-digilayn-on-primary px-3 py-1 rounded-full">Active Public Ecosystem</span>
                         <span class="text-xs font-black uppercase bg-digilayn-surface-container-low dark:bg-digilayn-surface-container-low px-3 py-1 rounded-full">On-Demand Transport &amp; Fleet</span>
@@ -106,25 +106,14 @@
                             Musa Mgijima independently built LaynRider’s native Android app, serverless backend and supporting web tools, taking ownership from implementation through testing and public release.
                         </p>
                         <p class="text-sm opacity-90 leading-relaxed mb-3">
-                            The app uses Kotlin and Jetpack Compose. Firebase Authentication, Firestore, Realtime Database, Cloud Storage and Cloud Functions support sign-in, data, live updates and backend workflows, without maintaining application servers.
+                            The Android apps use Kotlin and Jetpack Compose. Firebase Authentication, Firestore, Realtime Database, Cloud Storage and Cloud Functions support sign-in, booking records, live updates, document storage and backend workflows.
                         </p>
                         <p class="text-sm opacity-90 leading-relaxed mb-3">
-                            Musa coordinated community volunteers for closed testing without paid tester services, and took LaynRider through Google Play’s testing and production review process. The app is now publicly available on Google Play.
+                            Musa coordinated community volunteers for LaynRider’s closed testing without paid tester services and took the app through Google Play’s production review.
                         </p>
                         <p class="text-sm opacity-80 leading-relaxed">
                             Huawei AppGallery release preparation is underway. Musa is also learning AWS to build backend applications in future.
                         </p>
-                    </div>
-
-                    <!-- Official Google Play Release Banner -->
-                    <div class="p-4 mb-6 rounded-2xl bg-digilayn-primary/10 border border-digilayn-primary/30 flex items-start gap-3">
-                        <span class="text-2xl">📱</span>
-                        <div>
-                            <p class="text-sm font-bold text-digilayn-primary dark:text-digilayn-primary">LaynRider · Available on Google Play</p>
-                            <p class="text-xs opacity-90 mt-1">
-                                Install the official LaynRider app on <strong>Android 10 and newer</strong>. Google Play shows compatibility and download size for your device.
-                            </p>
-                        </div>
                     </div>
 
                     <div class="grid md:grid-cols-2 gap-4 mb-8">
@@ -136,36 +125,25 @@
                             <p class="font-bold mb-1">🚗 LaynDriver (Driver Partner)</p>
                             <p class="text-sm opacity-80">Democratic per-km pricing voting, live background dispatch radar, turn-by-turn navigation, and 100% direct cash settlements.</p>
                         </div>
-                        <div class="p-4 rounded-2xl bg-digilayn-primary-container dark:bg-digilayn-primary/10 border border-digilayn-primary dark:border-digilayn-primary/30">
+                        <div class="md:col-span-2 p-4 rounded-2xl bg-digilayn-primary-container dark:bg-digilayn-primary/10 border border-digilayn-primary dark:border-digilayn-primary/30">
                             <p class="font-bold mb-1">🛰️ Live Dispatch Radar &amp; Manager</p>
                             <p class="text-sm opacity-80">Full fleet oversight dashboard with live driver coordinates, booking controls, and review moderation.</p>
                         </div>
-                        <div class="p-4 rounded-2xl bg-digilayn-primary-container dark:bg-digilayn-primary/10 border border-digilayn-primary dark:border-digilayn-primary/30">
-                            <p class="font-bold mb-1">🔒 Privacy &amp; Account Deletion</p>
-                            <p class="text-sm opacity-80">Role-specific privacy information, account-deletion instructions, and clear details of retained booking data.</p>
-                        </div>
                     </div>
 
-                    <div class="flex flex-wrap gap-3">
-                        <a href="https://play.google.com/store/apps/details?id=com.digilayn.laynrider" target="_blank" class="px-6 py-3.5 bg-digilayn-primary text-digilayn-on-primary rounded-full text-sm font-black hover:bg-digilayn-primary transition shadow-lg flex items-center gap-2 digilayn-button">
-                            <span>📲</span> Get LaynRider on Google Play
-                        </a>
-                        <a href="/live/laynfleet/privacy" class="px-6 py-3.5 border border-digilayn-primary text-digilayn-primary dark:text-digilayn-primary rounded-full text-sm font-bold hover:bg-digilayn-primary-container dark:hover:bg-digilayn-primary-container/20 transition">
-                            Privacy &amp; Terms
-                        </a>
-                    </div>
+                    <a href="/portfolio#laynfleet-data-protection" class="font-bold text-digilayn-primary underline">How we protect rider and driver data</a>
                 </div>
 
-                <div class="space-y-4">
+                <div class="order-1 lg:order-2 space-y-4">
                     <div class="rounded-3xl bg-digilayn-surface-container-low dark:bg-digilayn-surface-container-low border border-digilayn-outline-variant dark:border-digilayn-outline-variant flex flex-col items-center justify-center text-center p-6">
                         <img src="img/laynrider.png" alt="LaynFleet" class="w-20 h-20 rounded-2xl shadow-md mb-3 object-contain" />
-                        <p class="font-black uppercase text-xs tracking-widest text-digilayn-primary">LaynRider Is Live on Google Play</p>
+                        <h4 class="font-bold">Available on Google Play</h4>
                         <div class="mt-4 w-full space-y-2">
                             <a href="https://play.google.com/store/apps/details?id=com.digilayn.laynrider" class="block w-full py-2 px-3 text-xs font-bold rounded-xl bg-digilayn-primary text-digilayn-on-primary hover:bg-digilayn-primary transition digilayn-button">
-                                📥 Get LaynRider on Google Play
+                                Get LaynRider on Google Play
                             </a>
-                            <a href="https://play.google.com/apps/testing/com.digilayn.layndriver" class="block w-full py-2 px-3 text-xs font-bold rounded-xl bg-digilayn-surface-container-low text-digilayn-on-surface dark:bg-digilayn-surface-container-high hover:bg-digilayn-surface transition">
-                                🧪 LaynDriver Closed Testing (Approved Testers)
+                            <a href="https://play.google.com/store/apps/details?id=com.digilayn.layndriver" class="block w-full py-2 px-3 text-xs font-bold rounded-xl bg-digilayn-primary text-digilayn-on-primary hover:bg-digilayn-primary transition digilayn-button">
+                                Get LaynDriver on Google Play
                             </a>
                         </div>
                     </div>
@@ -178,6 +156,33 @@
                 </div>
             </div>
         </div>
+
+        <section id="laynfleet-data-protection" class="card mt-8 scroll-mt-24 rounded-3xl p-8 md:p-12" aria-labelledby="laynfleet-data-protection-title">
+            <h3 id="laynfleet-data-protection-title" class="text-2xl md:text-3xl font-bold mb-6">How we protect rider and driver data</h3>
+            <dl class="grid gap-6 md:grid-cols-2">
+                <div>
+                    <dt class="font-bold mb-1">Encrypted connections and verified sign-in</dt>
+                    <dd class="text-sm opacity-90 leading-relaxed">The Android apps connect to the production API over HTTPS, which encrypts requests in transit. For ride operations, the backend verifies the Firebase Authentication ID token and checks whether it has been revoked.</dd>
+                </div>
+                <div>
+                    <dt class="font-bold mb-1">Access to bookings and licence uploads</dt>
+                    <dd class="text-sm opacity-90 leading-relaxed">Firestore Security Rules check the signed-in user’s relationship to a booking and limit which dispatch records approved drivers can see. Backend APIs control booking state changes. Cloud Storage rules limit access to driver licence uploads to the driver who owns the upload and authorised administrators.</dd>
+                </div>
+                <div>
+                    <dt class="font-bold mb-1">Location permissions and trip coordination</dt>
+                    <dd class="text-sm opacity-90 leading-relaxed">With permission, LaynRider uses the phone’s location only in the foreground for coverage checks or to set a pickup pin. LaynDriver uses live location while a driver is online or on an active trip. Matched riders and drivers can see contact details, and drivers can see the rider’s pickup pin.</dd>
+                </div>
+                <div>
+                    <dt class="font-bold mb-1">Account deletion and trip retention</dt>
+                    <dd class="text-sm opacity-90 leading-relaxed">Digilayn’s privacy policy prohibits selling personal information or trip history. You can request deletion of your shared Digilayn account and profile. LaynFleet retains completed ride records for 90 days for analysis, including if you delete your account during that period.</dd>
+                </div>
+            </dl>
+            <div class="flex flex-wrap gap-x-6 gap-y-3 mt-6 text-sm font-bold text-digilayn-primary">
+                <a href="/live/laynfleet/privacy" class="underline">LaynFleet privacy policy</a>
+                <a href="/live/laynfleet/terms" class="underline">LaynFleet terms</a>
+                <a href="/live/account-deletion" class="underline">Request account deletion</a>
+            </div>
+        </section>
     </section>
 
     <section>
